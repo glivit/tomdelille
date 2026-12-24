@@ -1,6 +1,12 @@
 # Adressen van de oude WordPress-site
 /osteopaat-knokke-old /osteopathie 301
 /osteopaat-knokke-old/ /osteopathie 301
+/osteopaat-knokke / 301
+/osteopaat-knokke/ / 301
+/partners / 301
+/partners/ / 301
+/osteopaat/* / 301
+/knokke/* / 301
 /contact /afspraak 301
 /contact/ /afspraak 301
 /wp-sitemap.xml /sitemap.xml 301

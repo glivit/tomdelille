@@ -11,6 +11,18 @@ een push naar een andere branch geeft een testadres.
 - `public/_headers` beveiliging en caching
 - `src/worker.js` www-redirect en contactformulier (`/api/contact`)
 - `wrangler.jsonc` Cloudflare-instellingen
+- `templates/` sjablonen voor nieuwe pagina's (niet online)
+- `scripts/check.py` controle van links, sitemap en vertalingen
+
+## Nieuwe pagina toevoegen
+
+1. `templates/pagina-nl.html` kopiëren naar `public/naam.html`, en
+   `templates/pagina-fr.html` naar `public/fr/nom.html`
+2. Alle woorden in HOOFDLETTERS vervangen, foto in `public/assets/img/`
+3. Beide adressen in `public/sitemap.xml` zetten (blok van `baby-en-kind` kopiëren)
+4. Linken vanuit `voor-wie` en `osteopathie`, en indien nodig in menu of footer
+5. `python3 scripts/check.py` moet "Alles in orde" geven
+6. Naar een branch pushen, testadres bekijken, dan pas naar `main`
 
 ## Contactformulier
 
