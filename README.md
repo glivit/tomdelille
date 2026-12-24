@@ -21,7 +21,7 @@ een push naar een andere branch geeft een testadres.
 2. Alle woorden in HOOFDLETTERS vervangen, foto in `public/assets/img/`
 3. Beide adressen in `public/sitemap.xml` zetten (blok van `baby-en-kind` kopiëren)
 4. Linken vanuit `voor-wie` en `osteopathie`, en indien nodig in menu of footer
-5. `python3 scripts/check.py` moet "Alles in orde" geven
+5. `python3 scripts/schema.py` zet de structured data, daarna moet `python3 scripts/check.py` "Alles in orde" geven
 6. Naar een branch pushen, testadres bekijken, dan pas naar `main`
 
 ## Contactformulier

@@ -2917,3 +2917,21 @@ body.menu-open .mobile-cta { display: none; }
 .photo-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .photo-strip img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 @media (max-width: 720px) { .photo-strip { grid-template-columns: 1fr; } .photo-strip img { aspect-ratio: 4 / 3; } }
+
+/* Feiten op de homepagina */
+.facts-title { color: var(--pearl); margin: 12px 0 40px; }
+.facts { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 64px; margin: 0; }
+.facts > div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(242, 235, 221, .16); }
+.facts dt { color: var(--khaki); font-size: .82rem; line-height: 1.6; }
+.facts dd { margin: 0; color: var(--pearl); font-size: .96rem; line-height: 1.5; }
+.facts a { color: inherit; border-bottom: 1px solid currentColor; }
+@media (max-width: 900px) { .facts { grid-template-columns: 1fr; } .facts > div { grid-template-columns: 110px 1fr; } }
+
+/* Vraagkoppen in de FAQ: enkel semantiek, geen eigen stijl */
+.faq-h { margin: 0; font: inherit; letter-spacing: inherit; }
+
+/* Tabel terugbetaling */
+.tabel { width: 100%; border-collapse: collapse; margin: 24px 0 16px; font-size: .96rem; }
+.tabel th, .tabel td { text-align: left; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); }
+.tabel th { font-weight: 500; font-size: .82rem; color: var(--taupe); }
+
