@@ -1,5 +1,5 @@
 // Cloudflare Worker voor tomdelille.be
-// - www.tomdelille.be -> tomdelille.be
+// - www.tomdelille.be -> tomdelille.be, http -> https
 // - POST /api/contact -> mail naar de praktijk (Cloudflare Email Sending)
 // - al de rest: statische bestanden uit /public
 
@@ -24,6 +24,12 @@ export default {
 
     if (url.hostname === `www.${DOMAIN}`) {
       url.hostname = DOMAIN;
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
+
+    // Altijd https op het echte domein
+    if (url.hostname === DOMAIN && url.protocol === 'http:') {
       url.protocol = 'https:';
       return Response.redirect(url.toString(), 301);
     }

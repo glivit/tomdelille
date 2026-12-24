@@ -10,6 +10,14 @@ if (header) {
   onScroll();
 }
 
+// Belbalk op gsm verbergen zolang de belknop in de hero zichtbaar is
+const callBar = document.querySelector('.mobile-cta');
+const heroHome = document.querySelector('.split-hero-home');
+if (callBar && heroHome) {
+  callBar.classList.add('wacht');
+  new IntersectionObserver(([e]) => callBar.classList.toggle('wacht', e.isIntersecting), { threshold: 0.35 }).observe(heroHome);
+}
+
 // Mobile nav toggle (legacy, in case .nav-toggle still exists)
 const navToggle = document.querySelector('.nav-toggle');
 const navLinks = document.querySelector('.nav-links');

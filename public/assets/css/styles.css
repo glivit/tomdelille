@@ -82,7 +82,7 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 ::selection { background: var(--cacao); color: var(--pearl); }
 
 /* ---------- Typography ---------- */
-h1, h2, h3, h4 {
+h1, h2, h3, h4, .kop4 {
   font-family: var(--display);
   font-weight: 300;
   letter-spacing: -.012em;
@@ -107,7 +107,7 @@ h3 {
   letter-spacing: -.005em;
   line-height: 1.25;
 }
-h4 {
+h4, .kop4 {
   font-family: var(--sans);
   font-size: .68rem;
   font-weight: 500;
@@ -746,7 +746,7 @@ section { padding: 110px 0; }
 }
 .dark-section > * { position: relative; z-index: 1; }
 .dark-section h1, .dark-section h2, .dark-section h3 { color: var(--white); }
-.dark-section h4 { color: var(--taupe); }
+.dark-section h4, .dark-section .kop4 { color: var(--taupe); }
 .dark-section p { color: var(--khaki); }
 .dark-section .eyebrow { color: var(--taupe); }
 .dark-section .feature-card,
@@ -833,7 +833,7 @@ section { padding: 110px 0; }
   border-top: 1px solid var(--cacao);
   padding: 22px 0;
 }
-.split-aside h4 { margin-bottom: 18px; }
+.split-aside h4, .split-aside .kop4 { margin-bottom: 18px; }
 .split-aside ul { display: flex; flex-direction: column; gap: 0; }
 .split-aside ul a {
   display: block;
@@ -1017,7 +1017,7 @@ section { padding: 110px 0; }
   mix-blend-mode: screen;
 }
 .site-footer > * { position: relative; z-index: 1; }
-.site-footer h4 { color: var(--taupe); margin-bottom: 22px; }
+.site-footer h4, .site-footer .kop4 { color: var(--taupe); margin-bottom: 22px; }
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr 1fr;
@@ -1958,7 +1958,7 @@ section { padding: 110px 0; }
 @media (max-width: 480px) {
   .wordmark-meta { grid-template-columns: 1fr; }
 }
-.wordmark-meta h4 { color: var(--taupe); margin-bottom: 10px; font-size: .62rem; }
+.wordmark-meta h4, .wordmark-meta .kop4 { color: var(--taupe); margin-bottom: 10px; font-size: .62rem; }
 .wordmark-meta a { color: var(--ink-soft); transition: color var(--t); }
 .wordmark-meta a:hover { color: var(--leather); }
 .wordmark-bottom {
@@ -2793,7 +2793,7 @@ body.menu-open .mobile-cta { display: none; }
     margin-bottom: 32px;
     padding: 14px 22px;
   }
-  .split-aside h4 { display: none; }
+.split-aside h4, .split-aside .kop4 { display: none; }
   .split-aside ul {
     display: flex;
     flex-direction: row;
@@ -2917,3 +2917,40 @@ body.menu-open .mobile-cta { display: none; }
 .photo-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .photo-strip img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
 @media (max-width: 720px) { .photo-strip { grid-template-columns: 1fr; } .photo-strip img { aspect-ratio: 4 / 3; } }
+
+/* Feiten op de homepagina */
+.facts-title { color: var(--pearl); margin: 12px 0 40px; }
+.facts { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 64px; margin: 0; }
+.facts > div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid rgba(242, 235, 221, .16); }
+.facts dt { color: var(--khaki); font-size: .82rem; line-height: 1.6; }
+.facts dd { margin: 0; color: var(--pearl); font-size: .96rem; line-height: 1.5; }
+.facts a { color: inherit; border-bottom: 1px solid currentColor; }
+@media (max-width: 900px) { .facts { grid-template-columns: 1fr; } .facts > div { grid-template-columns: 110px 1fr; } }
+
+/* Vraagkoppen in de FAQ: enkel semantiek, geen eigen stijl */
+.faq-h { margin: 0; font: inherit; letter-spacing: inherit; }
+
+/* Tabel terugbetaling */
+.tabel { width: 100%; border-collapse: collapse; margin: 24px 0 16px; font-size: .96rem; }
+.tabel th, .tabel td { text-align: left; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--line); }
+.tabel th { font-weight: 500; font-size: .82rem; color: var(--taupe); }
+
+/* Hero: altijd volledig zichtbaar zonder scrollen. De foto vult de ruimte en bepaalt nooit de hoogte. */
+.split-photo picture { display: contents; }
+.split-photo img { position: absolute; inset: 0; }
+.split-hero-home { height: calc(100vh - 86px); height: calc(100svh - 86px); min-height: 460px; max-height: 900px; }
+.split-hero-home .split-panel { padding: clamp(32px, 7vh, 88px) 64px; }
+@media (max-width: 900px) {
+  .split-hero-home { height: calc(100vh - 74px); height: calc(100svh - 74px); min-height: 480px; grid-template-rows: auto minmax(0, 1fr); }
+  .split-hero-home .split-panel { padding: 24px 22px; min-height: 0; }
+  .split-hero-home .split-panel .seal { display: none; }
+  .split-hero-home .split-panel h1 { margin-bottom: 0; }
+  .split-hero-home .split-panel .panel-foot { margin-top: 18px; }
+  .split-hero-home .split-photo { aspect-ratio: auto; }
+  .split-hero-sub .split-photo { aspect-ratio: 4 / 3; }
+}
+.split-hero-home h1 em { white-space: nowrap; }
+.split-hero-home .split-panel .panel-tagline { max-width: 32ch; }
+/* Belbalk op gsm pas tonen voorbij de hero, daar staat al een belknop */
+.mobile-cta { transition: opacity .25s, visibility .25s; }
+.mobile-cta.wacht { opacity: 0; visibility: hidden; }
