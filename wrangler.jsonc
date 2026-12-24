@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tomdelille",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    // Worker eerst (www-redirect, noindex op testadres), behalve voor statische bestanden
+    "run_worker_first": ["/*", "!/assets/*"]
+  },
+  // Contactformulier. Kan alleen naar dit ene adres mailen.
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "delille.tom@gmail.com",
+      "allowed_sender_addresses": ["website@tomdelille.be"]
+    }
+  ]
+}
