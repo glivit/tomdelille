@@ -11,7 +11,9 @@
 <link rel="alternate" hreflang="x-default" href="https://tomdelille.be/afspraak" />
 <meta name="theme-color" content="#EDE6D6" />
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
-<link href="https://api.fontshare.com/v2/css?f[]=switzer@300,400,500,600&f[]=general-sans@300,400,500,600&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@300,400,500,600&f[]=general-sans@300,400,500,600&display=swap" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@300,400,500,600&f[]=general-sans@300,400,500,600&display=swap" /></noscript>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
 <link rel="preload" as="image" href="/assets/img/tom-de-lille-osteopaat-behandeling.webp" fetchpriority="high" />
 <link rel="stylesheet" href="/assets/css/styles.css" />
@@ -286,7 +288,7 @@
   </div>
 </div>
 
-<section class="split-hero split-hero-sub" data-reveal>
+<section class="split-hero split-hero-sub">
   <div class="split-panel">
     <div>
       <div class="panel-breadcrumb">
@@ -297,8 +299,8 @@
     </div>
     <div class="panel-foot">
       <span class="panel-tagline">
-        De praktijk werkt op afspraak. Bel of mail.
-        Meestal lukt het binnen één à twee weken, soms eerder.
+        De praktijk werkt op afspraak. Bel, mail
+        of laat hieronder een bericht achter.
       </span>
     </div>
   </div>
@@ -311,7 +313,7 @@
   <div class="container">
     <div class="grid grid-2" style="gap:96px;align-items:start;">
       <div data-reveal>
-        <h4>Direct contact</h4>
+        <h2 class="kop4">Direct contact</h2>
         <div class="contact-card">
           <div class="contact-row">
             <span class="label">Telefoon</span>
@@ -338,7 +340,7 @@
       </div>
 
       <div data-reveal>
-        <h4>Een bericht achterlaten</h4>
+        <h2 class="kop4">Een bericht achterlaten</h2>
         <p>Geef een korte beschrijving van uw klacht en uw
         voorkeursmoment. We bellen u terug om de afspraak te bevestigen.</p>
 
@@ -385,7 +387,8 @@
         <span class="eyebrow">De praktijk</span>
         <h2>Helmweg 14, Knokke-Heist.</h2>
         <p>Een rustige zijstraat op enkele minuten van zee en het
-        centrum. Voor de deur is meestal plaats om te parkeren.</p>
+        centrum. U parkeert voor de deur en
+        neemt de lift naar boven.</p>
         <div style="margin-top:32px;">
           <a class="btn-link" style="color:var(--bone);border-color:var(--bone);" href="https://goo.gl/maps/xVobkguwDfuqCPJr7" target="_blank" rel="noopener">Open in Google Maps</a>
         </div>
@@ -408,7 +411,7 @@
         <p class="footer-tagline">Osteopathiepraktijk in Knokke-Heist. Cranio-sacrale benadering voor baby's, kinderen en volwassenen, sinds 1995.</p>
       </div>
       <div>
-        <h4>Praktijk</h4>
+        <p class="kop4">Praktijk</p>
         <ul class="footer-list">
           <li><a href="/over-mij">Over mij</a></li>
           <li><a href="/osteopathie">Osteopathie</a></li>
@@ -417,7 +420,7 @@
         </ul>
       </div>
       <div>
-        <h4>Voor wie</h4>
+        <p class="kop4">Voor wie</p>
         <ul class="footer-list">
           <li><a href="/voor-wie#baby">Baby's</a></li>
           <li><a href="/voor-wie#kind">Kinderen</a></li>
@@ -428,7 +431,7 @@
         </ul>
       </div>
       <div>
-        <h4>Contact</h4>
+        <p class="kop4">Contact</p>
         <ul class="footer-list">
           <li>Helmweg 14<br/>8300 Knokke-Heist</li>
           <li><a href="tel:050621567">050 62 15 67</a></li>
