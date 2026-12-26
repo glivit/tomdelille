@@ -5,6 +5,9 @@
    Fonts:   Switzer (body) · General Sans (display)
    ============================================================ */
 
+/* Reservelettertype even breed als Switzer: niets verspringt wanneer het echte lettertype geladen is */
+@font-face { font-family: "Reserve"; src: local("Arial"), local("Helvetica"), local("Liberation Sans"), local("Roboto"); }
+
 :root {
   --white:   #FFFFFF;
   --pearl:   #F2EBDD;          /* mortex tone */
@@ -25,9 +28,9 @@
   --line-dark: rgba(242, 235, 221, .14);
 
   /* Body — Suisse Int'l alternative */
-  --sans:    "Switzer", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --sans:    "Switzer", "Reserve", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   /* Display — Zapf Humanist alternative (humanist sans, slight flares) */
-  --display: "General Sans", "Switzer", -apple-system, sans-serif;
+  --display: "General Sans", "Switzer", "Reserve", -apple-system, sans-serif;
 
   --container: 1280px;
   --measure:   62ch;
@@ -2949,8 +2952,22 @@ body.menu-open .mobile-cta { display: none; }
   .split-hero-home .split-photo { aspect-ratio: auto; }
   .split-hero-sub .split-photo { aspect-ratio: 4 / 3; }
 }
-.split-hero-home h1 em { white-space: nowrap; }
+.split-hero-home h1 em { display: block; white-space: nowrap; }
 .split-hero-home .split-panel .panel-tagline { max-width: 32ch; }
 /* Belbalk op gsm pas tonen voorbij de hero, daar staat al een belknop */
 .mobile-cta { transition: opacity .25s, visibility .25s; }
 .mobile-cta.wacht { opacity: 0; visibility: hidden; }
+
+/* Langere teksten van Tom op de homepagina en de definitie op /osteopathie */
+.frame-card-tekst { max-width: 620px; }
+.frame-card-tekst p { margin-bottom: 18px; }
+.frame-card-tekst h3 { font-family: var(--display); font-weight: 400; font-size: 1.25rem; margin: 34px 0 14px; color: var(--ink); }
+.visie { max-width: 760px; }
+.visie .section-head { margin-bottom: 48px; }
+.visie .prose { max-width: none; }
+.visie .prose p { margin-bottom: 18px; }
+.prose blockquote.definitie { margin-top: 0; text-align: left; font-size: 1.25rem; }
+.prose blockquote.definitie cite { display: block; margin-top: 12px; font-family: var(--sans); font-style: normal; font-size: .82rem; letter-spacing: 0; color: var(--taupe); }
+.prose blockquote p { font-size: inherit; line-height: inherit; }
+.visie .prose p { max-width: none; }
+.visie .prose blockquote { font-size: 1.6rem; margin: 40px 0; }
