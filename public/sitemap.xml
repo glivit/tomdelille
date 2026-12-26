@@ -3,18 +3,18 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://tomdelille.be/</loc><lastmod>2026-12-24</lastmod>
+    <loc>https://tomdelille.be/</loc><lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://tomdelille.be/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://tomdelille.be/fr/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://tomdelille.be/" />
   </url>
   <url>
-    <loc>https://tomdelille.be/over-mij</loc><lastmod>2026-12-24</lastmod>
+    <loc>https://tomdelille.be/over-mij</loc><lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://tomdelille.be/over-mij" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://tomdelille.be/fr/a-propos" />
   </url>
   <url>
-    <loc>https://tomdelille.be/osteopathie</loc><lastmod>2026-12-24</lastmod>
+    <loc>https://tomdelille.be/osteopathie</loc><lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://tomdelille.be/osteopathie" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://tomdelille.be/fr/osteopathie" />
   </url>
@@ -49,9 +49,9 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://tomdelille.be/fr/confidentialite" />
   </url>
 
-  <url><loc>https://tomdelille.be/fr/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://tomdelille.be/fr/a-propos</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://tomdelille.be/fr/osteopathie</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://tomdelille.be/fr/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://tomdelille.be/fr/a-propos</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://tomdelille.be/fr/osteopathie</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://tomdelille.be/fr/pour-qui</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tomdelille.be/fr/bebe-et-enfant</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://tomdelille.be/fr/pratique</loc><lastmod>2026-12-24</lastmod></url>

@@ -2954,3 +2954,17 @@ body.menu-open .mobile-cta { display: none; }
 /* Belbalk op gsm pas tonen voorbij de hero, daar staat al een belknop */
 .mobile-cta { transition: opacity .25s, visibility .25s; }
 .mobile-cta.wacht { opacity: 0; visibility: hidden; }
+
+/* Langere teksten van Tom op de homepagina en de definitie op /osteopathie */
+.frame-card-tekst { max-width: 620px; }
+.frame-card-tekst p { margin-bottom: 18px; }
+.frame-card-tekst h3 { font-family: var(--display); font-weight: 400; font-size: 1.25rem; margin: 34px 0 14px; color: var(--ink); }
+.visie { max-width: 760px; }
+.visie .section-head { margin-bottom: 48px; }
+.visie .prose { max-width: none; }
+.visie .prose p { margin-bottom: 18px; }
+.prose blockquote.definitie { margin-top: 0; text-align: left; font-size: 1.25rem; }
+.prose blockquote.definitie cite { display: block; margin-top: 12px; font-family: var(--sans); font-style: normal; font-size: .82rem; letter-spacing: 0; color: var(--taupe); }
+.prose blockquote p { font-size: inherit; line-height: inherit; }
+.visie .prose p { max-width: none; }
+.visie .prose blockquote { font-size: 1.6rem; margin: 40px 0; }
