@@ -153,7 +153,9 @@ if (contactForm) {
           successEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
       } else {
-        throw new Error(result.error || (isFr ? "L'envoi a échoué." : 'De verzending is mislukt.'));
+        const fout = new Error(result.error || (isFr ? "L'envoi a échoué." : 'De verzending is mislukt.'));
+        fout.invoer = res.status === 400;
+        throw fout;
       }
     } catch (err) {
       if (errorEl) {
@@ -161,7 +163,24 @@ if (contactForm) {
         const reason = err instanceof TypeError
           ? (isFr ? "L'envoi a échoué." : 'De verzending is mislukt.')
           : err.message;
-        errorEl.textContent = reason + (isFr ? ' Appelez le 050 62 15 67.' : ' Bel direct op 050 62 15 67.');
+        if (err.invoer) {
+          errorEl.textContent = reason;
+        } else {
+          // Versturen lukt niet: zelfde bericht klaarzetten in het mailprogramma van de bezoeker
+          const veld = (n) => (contactForm.elements[n]?.value || '').trim();
+          const regels = isFr
+            ? [`Nom : ${veld('naam')}`, `Téléphone : ${veld('telefoon')}`, '', veld('bericht')]
+            : [`Naam: ${veld('naam')}`, `Telefoon: ${veld('telefoon')}`, '', veld('bericht')];
+          const onderwerp = isFr ? 'Demande de rendez-vous' : 'Afspraakaanvraag';
+          const mail = document.createElement('a');
+          mail.className = 'contact-mail';
+          mail.href = `mailto:delille.tom@gmail.com?subject=${encodeURIComponent(onderwerp)}&body=${encodeURIComponent(regels.join('\r\n'))}`;
+          mail.textContent = isFr ? 'Envoyer mon message par e-mail' : 'Mijn bericht via e-mail versturen';
+          errorEl.textContent = isFr
+            ? "L'envoi direct n'a pas fonctionné. Votre message est prêt dans votre messagerie, ou appelez le 050 62 15 67."
+            : 'Rechtstreeks versturen lukte niet. Uw bericht staat klaar voor uw mailprogramma, of bel 050 62 15 67.';
+          errorEl.append(mail);
+        }
         errorEl.hidden = false;
       }
       submitBtn.disabled = false;
