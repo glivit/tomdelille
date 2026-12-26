@@ -5,6 +5,9 @@
    Fonts:   Switzer (body) · General Sans (display)
    ============================================================ */
 
+/* Reservelettertype even breed als Switzer: niets verspringt wanneer het echte lettertype geladen is */
+@font-face { font-family: "Reserve"; src: local("Arial"), local("Helvetica"), local("Liberation Sans"), local("Roboto"); }
+
 :root {
   --white:   #FFFFFF;
   --pearl:   #F2EBDD;          /* mortex tone */
@@ -25,9 +28,9 @@
   --line-dark: rgba(242, 235, 221, .14);
 
   /* Body — Suisse Int'l alternative */
-  --sans:    "Switzer", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --sans:    "Switzer", "Reserve", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   /* Display — Zapf Humanist alternative (humanist sans, slight flares) */
-  --display: "General Sans", "Switzer", -apple-system, sans-serif;
+  --display: "General Sans", "Switzer", "Reserve", -apple-system, sans-serif;
 
   --container: 1280px;
   --measure:   62ch;
@@ -2949,7 +2952,7 @@ body.menu-open .mobile-cta { display: none; }
   .split-hero-home .split-photo { aspect-ratio: auto; }
   .split-hero-sub .split-photo { aspect-ratio: 4 / 3; }
 }
-.split-hero-home h1 em { white-space: nowrap; }
+.split-hero-home h1 em { display: block; white-space: nowrap; }
 .split-hero-home .split-panel .panel-tagline { max-width: 32ch; }
 /* Belbalk op gsm pas tonen voorbij de hero, daar staat al een belknop */
 .mobile-cta { transition: opacity .25s, visibility .25s; }
